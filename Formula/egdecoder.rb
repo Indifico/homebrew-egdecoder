@@ -1,6 +1,5 @@
 class Egdecoder < Formula
   desc "A simple project demonstrating the use of OOP structures, C++ project structure, and header including procedures."
-  version "1.0"
   homepage "https://github.com/Indifico/Elais-Gamma-Decoder"
   url "https://github.com/Indifico/Elais-Gamma-Decoder/releases/download/v1.0/egdecoder-v1.0-macos.tar.gz"
   sha256 "fbaf9df9c3c5fc15634178da0ff5e6b3bde658434d2c76c64bd3eb21c8ea4d04"
