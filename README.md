@@ -1,16 +1,17 @@
-# Indifico Egdecoder
+# Indifico egdecoder
+A single formula tap for [egdecoder](https://github.com/Indifico/Elais-Gamma-Decoder)
 
-## How do I install these formulae?
+## How do I install this formulae?
 
-`brew install indifico/egdecoder/<formula>`
+`brew install indifico/egdecoder/egdecoder`
 
-Or `brew tap indifico/egdecoder` and then `brew install <formula>`.
+Or `brew tap indifico/egdecoder` and then `brew install egdecoder`.
 
 Or, in a `brew bundle` `Brewfile`:
 
 ```ruby
 tap "indifico/egdecoder"
-brew "<formula>"
+brew "egdecoder"
 ```
 
 ## Documentation
